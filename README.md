@@ -7,10 +7,12 @@
 **CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your Stream Dock keys**
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/archive/refs/heads/main.zip)
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=metrics)
 
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS-0078d4)
 ![No drivers](https://img.shields.io/badge/drivers-not_needed-3ddc84)
+![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-coming_soon-f3fe39)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-system-metrics)
 
 <img src="screenshots/keys.png" alt="Metrics keys" width="720">
@@ -169,6 +171,10 @@ The plugin only reads statistics RTSS already publishes for its own overlay. It 
 Network speed is measured from the byte counters of every network adapter that is up, so it needs no extra setup. If it stays at 0 while you download something, check that the adapter you use is not a virtual one (Hyper-V, VirtualBox, VMware, WSL), because those are skipped on purpose. If it still does not work, send the plugin log.
 
 Plugin log: `com.diy.metrics.sdPlugin\plugin\log\plugin.log`
+
+## 🌐 More plugins
+
+Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A version for Elgato Stream Deck is coming soon.
 
 ## 📄 License
 
