@@ -7,7 +7,7 @@
 1. Download [com.diy.metrics.streamDeckPlugin](https://github.com/cherry-terry/ajazz-system-metrics/raw/main/elgato/com.diy.metrics.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
 
-Needs Windows and the Stream Deck app 7.1 or newer.
+Needs Windows or macOS and the Stream Deck app 7.1 or newer.
 
 ## Notes
 
