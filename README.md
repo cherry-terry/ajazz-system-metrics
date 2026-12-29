@@ -34,6 +34,8 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 
 ## 📦 Installation
 
+### Ajazz and other Stream Dock devices
+
 > [!IMPORTANT]
 > Quit Stream Dock completely, including the tray icon, before copying files.
 
@@ -42,6 +44,14 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
    - **macOS:** `~/Library/Application Support/HotSpot/StreamDock/plugins/`
 2. Start Stream Dock.
 3. Drag actions from the **Metrics** category onto your keys.
+
+### Elgato Stream Deck (beta)
+
+1. Download [com.diy.metrics.streamDeckPlugin](https://github.com/cherry-terry/ajazz-system-metrics/raw/main/elgato/com.diy.metrics.streamDeckPlugin).
+2. Double-click the file and confirm the installation in the Stream Deck app.
+3. Drag actions from the **Metrics** category onto your keys.
+
+Needs Windows or macOS and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
 
 ## 🎛️ Keys
 
