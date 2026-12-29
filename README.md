@@ -11,6 +11,7 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=metrics)
 [![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-system-metrics/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-system-metrics/releases)
+[![Report a problem](https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/issues/new)
 
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS-0078d4)
@@ -52,7 +53,7 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 2. Double-click the file and confirm the installation in the Stream Deck app.
 3. Drag actions from the **Metrics** category onto your keys.
 
-Needs Windows or macOS and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
+Needs Windows or macOS and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-system-metrics/issues/new).
 
 ## 🎛️ Keys
 
@@ -125,6 +126,8 @@ The plugin only reads the statistics RTSS already publishes for its own overlay,
 All keys share one reading per second. On Windows, a single hidden PowerShell process reads the built-in performance counters through WMI, the same counters Task Manager uses, and, when RTSS is running, its frame rate statistics. It exits with Stream Dock and stops when no Metrics key is on the device. On a Mac, network and battery come from `netstat` and `pmset`.
 
 ## 🛠️ Troubleshooting
+
+Something does not work, or you have an idea? [Write to me on GitHub](https://github.com/cherry-terry/ajazz-system-metrics/issues/new): name your device, the plugin version and what happened.
 
 ### Quick table
 
