@@ -1,0 +1,184 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.diy.metrics",
+  "Name": "Metrics",
+  "Version": "1.1.0.0",
+  "Author": "cherry-terry",
+  "Description": "CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your keys. Beta for Elgato Stream Deck.",
+  "URL": "https://deck.k10pixel.com/?app=metrics",
+  "Icon": "static/plugin",
+  "Category": "Metrics",
+  "CategoryIcon": "static/category",
+  "CodePath": "plugin/index.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "11"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "CPU",
+      "UUID": "com.diy.metrics.cpu",
+      "Icon": "static/list-cpu",
+      "Tooltip": "Processor load, the same number Task Manager shows",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-cpu",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "RAM",
+      "UUID": "com.diy.metrics.ram",
+      "Icon": "static/list-ram",
+      "Tooltip": "Memory in use",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-ram",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "GPU",
+      "UUID": "com.diy.metrics.gpu",
+      "Icon": "static/list-gpu",
+      "Tooltip": "Graphics load",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-gpu",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "VRAM",
+      "UUID": "com.diy.metrics.vram",
+      "Icon": "static/list-vram",
+      "Tooltip": "Video memory in use",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-vram",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Disk",
+      "UUID": "com.diy.metrics.disk",
+      "Icon": "static/list-disk",
+      "Tooltip": "How hard a drive is working, or how full it is",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-disk",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Network",
+      "UUID": "com.diy.metrics.net",
+      "Icon": "static/list-net",
+      "Tooltip": "Download and upload speed",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-net",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Battery",
+      "UUID": "com.diy.metrics.battery",
+      "Icon": "static/list-battery",
+      "Tooltip": "Battery charge or time left",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-battery",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "FPS",
+      "UUID": "com.diy.metrics.fps",
+      "Icon": "static/list-fps",
+      "Tooltip": "Game frame rate from RivaTuner (MSI Afterburner), Windows only",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-fps",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ]
+}
