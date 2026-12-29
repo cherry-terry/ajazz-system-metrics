@@ -6,6 +6,8 @@
 
 **CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your Stream Dock keys**
 
+Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Stream Deck](elgato), in beta.
+
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/archive/refs/heads/main.zip)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=metrics)
 
