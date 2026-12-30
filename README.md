@@ -6,12 +6,13 @@
 
 **CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your Stream Dock keys**
 
-Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Stream Deck](elgato), in beta.
+Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato), in beta.
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=metrics)
 [![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-system-metrics/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-system-metrics/releases)
 [![Report a problem](https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/issues/new)
+[<img src="screenshots/fifine.png" height="28" alt="Fifine AmpliGame D6">](#which-devices-work)
 
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS-0078d4)
@@ -34,9 +35,20 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 - 🪶 **Light**: all keys share one reading, so ten keys cost no more than one. No drivers, no admin prompt, no account, no background service.
 - 🍎 **Windows and macOS**.
 
+## Which devices work
+
+| Device | Knobs | Status |
+|---|---|---|
+| Ajazz AKP03E | 3 | Tested |
+| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | depends on the model | Should work, not tested |
+| Fifine AmpliGame D6 with the fifine Control Deck app | none | Should work, not tested |
+| Elgato Stream Deck | only Stream Deck + | [Beta](elgato), not tested on a device |
+
+Metrics does not use knobs, so every key works the same on a device without them.
+
 ## 📦 Installation
 
-### Ajazz and other Stream Dock devices
+### Ajazz, MiraBox, VSDinside and Fifine
 
 > [!IMPORTANT]
 > Quit Stream Dock completely, including the tray icon, before copying files.
@@ -46,6 +58,8 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
    - **macOS:** `~/Library/Application Support/HotSpot/StreamDock/plugins/`
 2. Start Stream Dock.
 3. Drag actions from the **Metrics** category onto your keys.
+
+On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). The folder and the steps are the same.
 
 ### Elgato Stream Deck (beta)
 
