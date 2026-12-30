@@ -12,7 +12,6 @@ Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6]
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=metrics)
 [![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-system-metrics/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-system-metrics/releases)
 [![Report a problem](https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/issues/new)
-[<img src="screenshots/fifine.png" height="28" alt="Fifine AmpliGame D6">](#which-devices-work)
 
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS-0078d4)
