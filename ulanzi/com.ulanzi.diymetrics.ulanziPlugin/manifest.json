@@ -1,0 +1,180 @@
+{
+  "UUID": "com.ulanzi.ulanzistudio.diymetrics",
+  "Name": "Metrics",
+  "Version": "1.1.0",
+  "Author": "DIY",
+  "Description": "CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your keys. Beta for Ulanzi decks.",
+  "Icon": "static/plugin.png",
+  "Category": "Metrics",
+  "CategoryIcon": "static/plugin.png",
+  "CodePath": "plugin/index.js",
+  "Type": "JavaScript",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "CPU",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.cpu",
+      "Icon": "static/cpu.png",
+      "Tooltip": "Processor load, the same number Task Manager shows",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "CPU",
+          "Image": "static/cpu.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "RAM",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.ram",
+      "Icon": "static/ram.png",
+      "Tooltip": "Memory in use",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "RAM",
+          "Image": "static/ram.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "GPU",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.gpu",
+      "Icon": "static/gpu.png",
+      "Tooltip": "Graphics load",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "GPU",
+          "Image": "static/gpu.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "VRAM",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.vram",
+      "Icon": "static/vram.png",
+      "Tooltip": "Video memory in use",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "VRAM",
+          "Image": "static/vram.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Disk",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.disk",
+      "Icon": "static/disk.png",
+      "Tooltip": "How hard a drive is working, or how full it is",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Disk",
+          "Image": "static/disk.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Network",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.net",
+      "Icon": "static/net.png",
+      "Tooltip": "Download and upload speed",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Network",
+          "Image": "static/net.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Battery",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.battery",
+      "Icon": "static/battery.png",
+      "Tooltip": "Battery charge or time left",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Battery",
+          "Image": "static/battery.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "FPS",
+      "UUID": "com.ulanzi.ulanzistudio.diymetrics.fps",
+      "Icon": "static/fps.png",
+      "Tooltip": "Game frame rate from RivaTuner (MSI Afterburner), Windows only",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "FPS",
+          "Image": "static/fps.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    }
+  ]
+}

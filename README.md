@@ -6,7 +6,7 @@
 
 **CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your Stream Dock keys**
 
-Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato), in beta.
+Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There are also versions for [Elgato Stream Deck](elgato) and [Ulanzi decks](ulanzi), both in beta.
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-system-metrics/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=metrics)
@@ -17,6 +17,7 @@ Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6]
 ![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS-0078d4)
 ![No drivers](https://img.shields.io/badge/drivers-not_needed-3ddc84)
 [![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39)](elgato)
+[![Ulanzi](https://img.shields.io/badge/Ulanzi-beta-f3fe39)](ulanzi)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-system-metrics)
 
 <img src="screenshots/keys.png" alt="Metrics keys" width="720">
@@ -42,6 +43,7 @@ Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6]
 | Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | depends on the model | Should work, not tested |
 | Fifine AmpliGame D6 with the fifine Control Deck app | none | Should work, not tested |
 | Elgato Stream Deck | only Stream Deck + | [Beta](elgato), not tested on a device |
+| Ulanzi D200, D200H, D200X, Dial | only D200X and Dial | [Beta](ulanzi), not tested on a device |
 
 Metrics does not use knobs, so every key works the same on a device without them.
 
@@ -67,6 +69,16 @@ On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). Th
 3. Drag actions from the **Metrics** category onto your keys.
 
 Needs Windows or macOS and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-system-metrics/issues/new).
+
+### Ulanzi (beta)
+
+1. Download [Metrics-Ulanzi-beta.zip](https://github.com/cherry-terry/ajazz-system-metrics/releases/latest/download/Metrics-Ulanzi-beta.zip) and unpack it.
+2. Quit Ulanzi Studio completely.
+3. Copy the `com.ulanzi.diymetrics.ulanziPlugin` folder to
+   `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`
+4. Start Ulanzi Studio and drag actions from the **Metrics** category onto your keys.
+
+Needs Windows 10 or 11 and Ulanzi Studio. Tested on a simulated Ulanzi Studio only: if something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-system-metrics/issues/new) and name your model.
 
 ## 🎛️ Keys
 
