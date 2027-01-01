@@ -4,7 +4,7 @@
   "Name": "Metrics",
   "Version": "1.1.0.0",
   "Author": "cherry-terry",
-  "Description": "CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your keys. Beta for Elgato Stream Deck.",
+  "Description": "CPU, RAM, GPU, VRAM, disk, network, battery and FPS, live on your keys.",
   "URL": "https://deck.k10pixel.com/?app=metrics",
   "Icon": "static/plugin",
   "Category": "Metrics",
